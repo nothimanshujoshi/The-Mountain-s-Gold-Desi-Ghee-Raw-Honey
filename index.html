@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Mountain's Gold | Pure Desi Ghee & Raw Honey</title>
+    <meta name="description" content="Born in the lap of the mountains. Crafted with purity, served with honesty. Desi Ghee & Raw Honey.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            gold: '#D49A38',     /* Raw Amber / Honey Gold */
+                            green: '#1A362D',    /* Himalayan Pine Green */
+                            stone: '#E8EBE9',    /* Mountain Stone/Light */
+                            cream: '#FDFBF7',    /* Pure Snow/Off-White */
+                            dark: '#111827',
+                            text: '#2D3748'
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(26, 54, 45, 0.08)',
+                        'glow': '0 0 20px rgba(212, 154, 56, 0.25)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FDFBF7;
+            color: #2D3748;
+        }
+
+        /* Glassmorphism Header */
+        .glass-nav {
+            background: rgba(253, 251, 247, 0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(26, 54, 45, 0.05);
+        }
+
+        /* Hide Scrollbar */
+        .hide-scroll::-webkit-scrollbar { display: none; }
+        .hide-scroll { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* Button micro-interaction */
+        .btn-premium {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .btn-premium:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px -5px rgba(212, 154, 56, 0.4);
+        }
+
+        /* Accordion transition */
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-gold selection:text-white pb-20 md:pb-0">
+
+    <div class="bg-brand-green text-white text-[11px] md:text-xs font-bold tracking-widest uppercase text-center py-2.5">
+        🏔️ Sourced directly from the mountains | 100% Secure Prepaid Orders 💵
+    </div>
+
+    <nav class="glass-nav sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            
+            <button class="lg:hidden text-brand-green">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+
+            <a href="#" class="flex flex-col items-center lg:items-start group">
+                <span class="font-serif text-2xl font-bold text-brand-green leading-none tracking-tight">
+                    The Mountain's Gold
+                </span>
+                <span class="text-[9px] uppercase tracking-[0.2em] text-brand-gold font-bold mt-1">Purity & Honesty</span>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-8 text-xs font-bold uppercase tracking-widest text-brand-green">
+                <a href="#shop" class="hover:text-brand-gold transition">Desi Ghee</a>
+                <a href="#shop" class="hover:text-brand-gold transition">Raw Honey</a>
+                <a href="#process" class="hover:text-brand-gold transition">Our Roots</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="#" class="relative group">
+                    <div class="p-2 bg-brand-stone rounded-full group-hover:bg-brand-gold transition">
+                        <i data-lucide="shopping-bag" class="w-5 h-5 text-brand-green group-hover:text-white transition"></i>
+                    </div>
+                    <span class="absolute -top-1 -right-1 bg-brand-gold text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold border-2 border-brand-cream">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-10 pb-16 lg:pt-20 lg:pb-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                
+                <div data-aos="fade-right">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-stone text-brand-green text-xs font-bold uppercase tracking-wider mb-6 border border-brand-green/10">
+                        <i data-lucide="mountain" class="w-3 h-3 text-brand-gold"></i> Born in the Lap of the Mountains
+                    </div>
+                    
+                    <h1 class="text-4xl lg:text-6xl font-serif font-bold text-brand-dark leading-[1.1] mb-6">
+                        Crafted with Purity. <br>
+                        <span class="italic text-brand-gold font-light">Served with Honesty.</span>
+                    </h1>
+                    
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed max-w-lg font-light">
+                        Discover the untamed essence of nature. Our signature Desi Ghee and Raw Honey are harvested directly from the highlands—just the way nature intended.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#shop" class="bg-brand-green text-white px-8 py-4 rounded-lg font-bold text-sm tracking-widest uppercase btn-premium text-center">
+                            Shop The Gold
+                        </a>
+                        <a href="#process" class="flex items-center justify-center gap-2 px-8 py-4 rounded-lg font-bold text-brand-green hover:bg-brand-stone transition border border-brand-green/20 text-sm tracking-widest uppercase">
+                            Our Origins
+                        </a>
+                    </div>
+                    
+                    <div class="mt-8 flex items-center gap-2 text-xs font-bold text-gray-500 uppercase tracking-widest">
+                        <i data-lucide="shield-check" class="w-4 h-4 text-brand-gold"></i>
+                        <span>100% Prepaid & Secure Deliveries 💵</span>
+                    </div>
+                </div>
+
+                <div class="relative" data-aos="fade-left">
+                    <div class="absolute inset-0 bg-brand-gold/10 rounded-full blur-3xl transform scale-90 translate-y-10"></div>
+                    <img src="https://www.designerpeople.com/wp-content/uploads/2025/05/cow-ghee-label-design.webp?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
+                         alt="Mountain Sourced Raw Honey & Ghee" 
+                         class="relative z-10 w-full rounded-2xl shadow-2xl object-cover aspect-[4/5] md:aspect-square">
+                    
+                    <div class="absolute bottom-10 -left-6 bg-white p-4 rounded-xl shadow-soft flex items-center gap-3 z-20">
+                        <div class="bg-brand-stone p-2 rounded-full">
+                            <i data-lucide="droplet" class="w-5 h-5 text-brand-gold"></i>
+                        </div>
+                        <div>
+                            <p class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">Unprocessed</p>
+                            <p class="text-sm font-bold text-brand-dark">100% Raw Nature</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="border-y border-brand-green/10 bg-white">
+        <div class="max-w-7xl mx-auto px-4 py-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="flex flex-col items-center gap-2">
+                    <i data-lucide="mountain-snow" class="w-6 h-6 text-brand-gold"></i>
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-dark">High Altitude Origin</span>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <i data-lucide="leaf" class="w-6 h-6 text-brand-gold"></i>
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-dark">Zero Additives</span>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <i data-lucide="droplet" class="w-6 h-6 text-brand-gold"></i>
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-dark">Unpasteurized</span>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <i data-lucide="lock" class="w-6 h-6 text-brand-gold"></i>
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-dark">100% Prepaid Secure</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shop" class="py-20 lg:py-32 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-20 items-start">
+                
+                <div class="lg:col-span-5 h-fit lg:sticky lg:top-32 order-2 lg:order-1">
+                    <div class="mb-4 text-brand-gold font-bold text-[10px] uppercase tracking-[0.2em]">Signature Offering</div>
+                    <h2 class="font-serif text-4xl lg:text-5xl text-brand-dark mb-4">Mountain's Pure Desi Ghee</h2>
+                    
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="flex text-yellow-500"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                        <span class="text-sm font-semibold text-gray-500 underline">(98 Reviews)</span>
+                    </div>
+
+                    <p class="text-gray-600 mb-8 font-light leading-relaxed">
+                        Hand-churned using the ancient Bilona method. Derived from the milk of free-grazing cows in the crisp mountain air. Rich, granular, and incredibly aromatic.
+                    </p>
+                    
+                    <div class="flex items-baseline gap-4 mb-8">
+                        <span class="text-3xl font-bold text-brand-dark">₹849</span>
+                        <span class="text-lg text-gray-400 line-through">₹1050</span>
+                        <span class="bg-brand-gold/10 text-brand-gold text-[10px] font-bold px-2 py-1 rounded uppercase tracking-wider">Launch Offer</span>
+                    </div>
+
+                    <div class="mb-8">
+                        <label class="block text-[10px] font-bold uppercase tracking-widest text-gray-400 mb-3">Select Product</label>
+                        <div class="grid grid-cols-2 gap-4">
+                            <button class="border-2 border-brand-green bg-brand-stone text-brand-green py-3 rounded-lg text-sm font-bold uppercase tracking-widest transition relative">
+                                Pure Ghee (500ml)
+                                <span class="absolute -top-2 -right-2 bg-brand-gold text-white text-[9px] px-2 py-0.5 rounded-full">BEST</span>
+                            </button>
+                            <button class="border border-gray-200 text-gray-400 py-3 rounded-lg text-sm font-bold uppercase tracking-widest hover:border-brand-green hover:text-brand-green transition">
+                                Raw Honey (500g)
+                            </button>
+                        </div>
+                    </div>
+
+                    <button class="w-full bg-brand-green text-white py-4 rounded-lg text-sm font-bold uppercase tracking-widest hover:bg-[#12261f] transition mb-3 shadow-glow flex justify-center items-center gap-2 btn-premium">
+                        Buy Now <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </button>
+                    <p class="text-[10px] text-center text-gray-500 uppercase tracking-widest mb-8">
+                        *Please Note: We only accept Prepaid Orders 💵
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-y-4 text-[10px] font-bold uppercase tracking-widest text-gray-500 mb-8">
+                        <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold"></i> Bilona Churned</div>
+                        <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold"></i> Lab Tested Pure</div>
+                        <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold"></i> Secure Packaging</div>
+                        <div class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold"></i> Pan-India Shipping</div>
+                    </div>
+                    
+                    <div class="border-t border-gray-200">
+                         <details class="group py-4 cursor-pointer border-b border-gray-200">
+                            <summary class="flex justify-between items-center font-serif text-lg text-brand-dark">
+                                Why Mountain's Gold? <span class="transition group-open:rotate-180 text-brand-gold"><i data-lucide="chevron-down" class="w-5 h-5"></i></span>
+                            </summary>
+                            <div class="text-gray-600 mt-4 leading-relaxed font-light text-sm">
+                                The high-altitude environment, pure water, and unpolluted herbs grazed by our cows result in milk that is exceptionally rich in nutrients. This creates ghee and honey with a taste and purity that cannot be replicated in the plains.
+                            </div>
+                        </details>
+                        <details class="group py-4 cursor-pointer border-b border-gray-200">
+                            <summary class="flex justify-between items-center font-serif text-lg text-brand-dark">
+                                Shipping & Payment <span class="transition group-open:rotate-180 text-brand-gold"><i data-lucide="chevron-down" class="w-5 h-5"></i></span>
+                            </summary>
+                            <div class="text-gray-600 mt-4 leading-relaxed font-light text-sm">
+                                To ensure the highest commitment and fastest delivery directly from the mountains to your doorstep, we process <strong>Prepaid Orders Only</strong>. Secure payments via UPI, Cards, and Netbanking. Dispatched within 24 hours.
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-6 order-1 lg:order-2">
+                    <img src="https://t3.ftcdn.net/jpg/07/25/62/64/360_F_725626447_vJOVfhq0warxn3Kl18XYRkYMh1Z0Ouqp.jpg?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                         class="w-full aspect-square md:aspect-[4/3] object-cover rounded-2xl shadow-soft" alt="Pure Ghee">
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <img src="https://orgure.in/cdn/shop/files/Gir_Ghee_-_Main_image.jpg?v=1768926461?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             class="w-full aspect-[4/5] object-cover rounded-2xl shadow-soft" alt="Raw Honey">
+                        <img src="https://ardentsource.co.uk/cdn/shop/files/A2_Ghee_20_abc03045-402b-4622-a74f-bc7a5cf8fafd.jpg?v=1765529546&width=1946?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             class="w-full aspect-[4/5] object-cover rounded-2xl shadow-soft" alt="Mountain Origin">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="py-24 bg-brand-green text-brand-cream relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/black-scales.png')]"></div>
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-16">
+                <span class="text-brand-gold text-[10px] font-bold uppercase tracking-[0.2em] mb-2 block">Our Ethos</span>
+                <h2 class="font-serif text-4xl md:text-5xl mb-4">Just the way nature intended</h2>
+                <p class="font-light text-brand-stone/80 max-w-xl mx-auto">We don't manufacture; we harvest. Our process is a tribute to the raw power and purity of the Himalayas.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 mx-auto bg-brand-cream/10 rounded-full flex items-center justify-center mb-6 text-brand-gold">
+                        <i data-lucide="mountain" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif text-xl mb-2">High Altitude Sourcing</h3>
+                    <p class="text-sm font-light text-brand-stone/70">Far from urban pollution, ensuring every drop is untainted and potent.</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 mx-auto bg-brand-cream/10 rounded-full flex items-center justify-center mb-6 text-brand-gold">
+                        <i data-lucide="hand-heart" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif text-xl mb-2">Honest Crafting</h3>
+                    <p class="text-sm font-light text-brand-stone/70">Traditional Bilona for Ghee, cold extraction for Honey. No shortcuts.</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 mx-auto bg-brand-cream/10 rounded-full flex items-center justify-center mb-6 text-brand-gold">
+                        <i data-lucide="package" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif text-xl mb-2">Purity in a Jar</h3>
+                    <p class="text-sm font-light text-brand-stone/70">Securely packed and dispatched directly to your home via prepaid orders.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+                <div>
+                    <span class="text-brand-gold text-[10px] font-bold uppercase tracking-[0.2em] mb-2 block">From Our Patrons</span>
+                    <h2 class="font-serif text-3xl md:text-4xl text-brand-dark">Purity You Can Taste</h2>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="font-bold text-xl">4.9/5</span>
+                    <div class="flex text-yellow-500"><i data-lucide="star" class="w-5 h-5 fill-current"></i></div>
+                </div>
+            </div>
+
+            <div class="flex overflow-x-auto gap-6 hide-scroll pb-8 snap-x">
+                <div class="min-w-[320px] md:min-w-[400px] bg-brand-stone/30 p-8 rounded-2xl border border-brand-stone shadow-soft snap-start">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="bg-brand-green/10 text-brand-green text-[10px] font-bold px-2 py-1 rounded-full flex items-center gap-1 uppercase tracking-wider">
+                            <i data-lucide="check-circle" class="w-3 h-3"></i> Verified Buyer
+                        </span>
+                    </div>
+                    <div class="flex text-brand-gold w-4 mb-3"><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i></div>
+                    <p class="text-gray-700 text-sm leading-relaxed mb-6 font-light">"The aroma of this ghee takes me back to my childhood in Himachal. It's grainy, rich, and absolutely genuine. Prepaid delivery was seamless and very fast."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-brand-green text-white rounded-full flex items-center justify-center font-bold font-serif">K</div>
+                        <div>
+                            <p class="font-bold text-sm text-brand-dark">Kavita R.</p>
+                            <p class="text-[10px] text-gray-400 uppercase tracking-widest">Delhi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="min-w-[320px] md:min-w-[400px] bg-brand-stone/30 p-8 rounded-2xl border border-brand-stone shadow-soft snap-start">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="bg-brand-green/10 text-brand-green text-[10px] font-bold px-2 py-1 rounded-full flex items-center gap-1 uppercase tracking-wider">
+                            <i data-lucide="check-circle" class="w-3 h-3"></i> Verified Buyer
+                        </span>
+                    </div>
+                    <div class="flex text-brand-gold w-4 mb-3"><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i></div>
+                    <p class="text-gray-700 text-sm leading-relaxed mb-6 font-light">"Bought the raw honey and the ghee combo. The honey is so thick and unprocessed, just perfect for my morning tea. Love the honesty of the brand."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-brand-green text-white rounded-full flex items-center justify-center font-bold font-serif">A</div>
+                        <div>
+                            <p class="font-bold text-sm text-brand-dark">Anirudh M.</p>
+                            <p class="text-[10px] text-gray-400 uppercase tracking-widest">Mumbai</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-dark text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-12 border-b border-gray-800 pb-12">
+            
+            <div class="col-span-1 md:col-span-1">
+                <span class="font-serif text-3xl font-bold text-white leading-none tracking-tight block mb-4">
+                    The Mountain's Gold
+                </span>
+                <p class="text-gray-400 text-sm font-light leading-relaxed mb-6">
+                    Born in the lap of the mountains 🏔️<br>
+                    Crafted with purity, served with honesty.
+                </p>
+                <a href="https://www.instagram.com/themountainsgold.in/" target="_blank" class="inline-flex items-center gap-2 text-brand-gold hover:text-white transition text-sm font-bold uppercase tracking-widest">
+                    <i data-lucide="instagram" class="w-5 h-5"></i> @themountainsgold.in
+                </a>
+            </div>
+
+            <div>
+                <h4 class="text-brand-gold text-[10px] font-bold uppercase tracking-[0.2em] mb-6">Explore</h4>
+                <ul class="space-y-4 text-sm font-light text-gray-400">
+                    <li><a href="#" class="hover:text-white transition">Shop Desi Ghee</a></li>
+                    <li><a href="#" class="hover:text-white transition">Shop Raw Honey</a></li>
+                    <li><a href="#" class="hover:text-white transition">Our Story</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-brand-gold text-[10px] font-bold uppercase tracking-[0.2em] mb-6">Support</h4>
+                <ul class="space-y-4 text-sm font-light text-gray-400">
+                    <li><a href="#" class="hover:text-white transition">Track Order</a></li>
+                    <li><a href="#" class="hover:text-white transition">Shipping Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition">Prepaid Terms</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-brand-gold text-[10px] font-bold uppercase tracking-[0.2em] mb-6">100% Secure</h4>
+                <div class="space-y-4 text-sm font-light text-gray-400">
+                    <p>We process <strong>Prepaid Orders 💵</strong> exclusively to guarantee swift delivery and product safety.</p>
+                    <div class="flex gap-4 mt-4">
+                        <i data-lucide="credit-card" class="w-6 h-6 text-gray-500"></i>
+                        <i data-lucide="smartphone" class="w-6 h-6 text-gray-500"></i>
+                        <i data-lucide="lock" class="w-6 h-6 text-gray-500"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 pt-8 flex flex-col md:flex-row justify-between items-center text-[10px] font-bold uppercase tracking-widest text-gray-600">
+            <p>&copy; 2026 The Mountain's Gold. All Rights Reserved.</p>
+            <div class="flex gap-4 mt-4 md:mt-0">
+                <span>Privacy</span>
+                <span>Terms</span>
+            </div>
+        </div>
+    </footer>
+
+    <div class="md:hidden fixed bottom-0 left-0 w-full bg-white shadow-[0_-10px_30px_rgba(0,0,0,0.1)] p-4 flex items-center justify-between z-50 border-t border-gray-100">
+        <div class="flex flex-col">
+            <span class="text-[10px] text-brand-gold font-bold uppercase tracking-widest">Prepaid Only 💵</span>
+            <div class="flex items-center gap-2">
+                <span class="text-xl font-bold text-brand-dark">₹849</span>
+                <span class="text-xs text-gray-400 line-through">₹1050</span>
+            </div>
+        </div>
+        <button class="bg-brand-green text-white px-8 py-3 rounded-lg text-xs font-bold uppercase tracking-widest shadow-glow hover:bg-[#12261f] transition flex items-center gap-2">
+            Buy Now
+        </button>
+    </div>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+        
+        // Initialize AOS Animations
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 50
+        });
+
+        // Sticky Header Drop Shadow Logic
+        const nav = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-sm');
+            } else {
+                nav.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body>
+</html>
